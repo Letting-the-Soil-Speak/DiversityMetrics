@@ -1,5 +1,5 @@
 # DiversityMetrics
-The repository contains R scripts for microbial community diversity analysis. 
+The repository contains R scripts for SedaDNA diversity analysis. 
 
 **Main Application:**
 - `app.R` - A Shiny web application that provides an interactive interface for the entire analysis pipeline
